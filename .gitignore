@@ -1,0 +1,8 @@
+DOCUMENTATION_INDEX.md
+*.md
+venv/
+node_modules/
+.vscode/
+.env
+__pycache__/
+

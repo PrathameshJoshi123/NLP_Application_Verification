@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+PyMuPDF
+python-dotenv
+requests
+aiofiles
+pymongo
+langchain
+deepagents
+langchain-mistralai
+langchain-mcp-adapters
+mcp
+tenacity
+
